@@ -10,7 +10,7 @@ local Data = MoneyLooter.Data
 ---@class ML_Profiler
 local Profiler = MoneyLooter.Profiler
 ---@class ML_Appearance
-local Appareance = MoneyLooter.Appearance
+local Appearance = MoneyLooter.Appearance
 ---@class ML_Debug
 local Debug = MoneyLooter.Debug
 
@@ -60,7 +60,7 @@ local IsJewellery = Data.IsJewellery
 local IsBoP = Data.IsBoP
 local IsRecipe = Data.IsRecipe
 local IsWeaponTool = Data.IsWeaponTool
-local IsUniqueAppearance = Appareance.IsUniqueAppearance
+local IsUniqueAppearance = Appearance.IsUniqueAppearance
 local ScrapIsJunk = Data.ScrapIsJunk
 local GetOldMoney = Data.GetOldMoney
 local AddRawMoney = Data.AddRawMoney
@@ -68,7 +68,7 @@ local SetOldMoney = Data.SetOldMoney
 local SetInteractionPaused = Data.SetInteractionPaused
 local UpdateLoot = MoneyLooter.UI.UpdateLoot
 local UpdateRawMoney = MoneyLooter.UI.UpdateRawMoney
-local GetAlwaysAuctionUniqueAppareances = Data.GetAlwaysAuctionUniqueAppareances
+local GetAlwaysAuctionUniqueAppearances = Data.GetAlwaysAuctionUniqueAppearances
 local GetForceVendorJewellery = Data.GetForceVendorJewellery
 ------------------------------------------------------------------------------
 local playerName = GetUnitName("player")
@@ -363,7 +363,7 @@ function Core.CalculatePrice(itemLink)
         if isUniqueAppearance then
             icon = Constants.ItemAction.AuctionUnique
 
-            if GetAlwaysAuctionUniqueAppareances() then
+            if GetAlwaysAuctionUniqueAppearances() then
                 Debug.Warn("AuctionUnique")
                 return saveAndReturn(price, Constants.ItemAction.AuctionUnique)
             end

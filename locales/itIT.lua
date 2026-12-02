@@ -96,7 +96,7 @@ Locales.itIT = function()
     L["SELL_BUTTON_TOOLTIP"] =
     "Use MoneyLooter filters to sell everything you don't want. Auction and disenchant items are never sold."
     L["SELL_OPEN"] = "|cFFd8de35MoneyLooter:|r Can sell %d items for %s."
-    L["CONFIG_ALWAYS_AUCTION_UNIQUES"] = "Always sell at AH unique appareances"
-    L["CONFIG_FORCE_VENDOR_JELLEWERY"] = "Force vendor price for jewellery"
+    L["CONFIG_ALWAYS_AUCTION_UNIQUES"] = "Always sell at AH unique appearances"
+    L["CONFIG_FORCE_VENDOR_JEWELLERY"] = "Force vendor price for jewellery"
     return L
 end

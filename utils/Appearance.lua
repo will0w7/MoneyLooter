@@ -97,7 +97,7 @@ function Appearance.IsUniqueAppearance(itemInfo)
         return obtainable == 1, obtainable, sourceID, visualID
     end
 
-    -- fallback, count all appareances
+    -- fallback, count all appearances
     local count = #allSources
     return count == 1, count, sourceID, visualID
 end

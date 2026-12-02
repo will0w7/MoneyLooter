@@ -72,7 +72,7 @@ Data.DB.prototype = {
     ForceVendorPrice = false,
     UseDisenchantValue = false,
     ForceUseDisenchantValue = { false, false, false, false },
-    AlwaysAuctionUniqueAppareances = false,
+    AlwaysAuctionUniqueAppearances = false,
     ForceVendorJewellery = false
 }
 
@@ -641,13 +641,13 @@ function Data.SetUIScale(scale)
 end
 
 ---@param value boolean
-function Data.SetAlwaysAuctionUniqueAppareances(value)
-    MoneyLooterDB.AlwaysAuctionUniqueAppareances = value
+function Data.SetAlwaysAuctionUniqueAppearances(value)
+    MoneyLooterDB.AlwaysAuctionUniqueAppearances = value
 end
 
 ---@return boolean
-function Data.GetAlwaysAuctionUniqueAppareances()
-    return MoneyLooterDB.AlwaysAuctionUniqueAppareances
+function Data.GetAlwaysAuctionUniqueAppearances()
+    return MoneyLooterDB.AlwaysAuctionUniqueAppearances
 end
 
 ---@param value boolean
