@@ -91,6 +91,14 @@ local function initialize_db()
         setmetatable(MoneyLooterDB, nil)
     end
     setmetatable(MoneyLooterDB, Data.DB.mt)
+
+    -- Migrate the misspelled key
+    if rawget(MoneyLooterDB, "AlwaysAuctionUniqueAppearances") == nil
+        and rawget(MoneyLooterDB, "AlwaysAuctionUniqueAppareances") ~= nil then
+        MoneyLooterDB.AlwaysAuctionUniqueAppearances =
+            rawget(MoneyLooterDB, "AlwaysAuctionUniqueAppareances")
+    end
+    MoneyLooterDB.AlwaysAuctionUniqueAppareances = nil
 end
 
 Data.XDB = {}
