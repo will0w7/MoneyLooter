@@ -24,6 +24,7 @@ local AuctionatorApi = Auctionator and Auctionator.API and Auctionator.API.v1
 local AuctioneerApi = Auctioneer
 local RECrystallize_PriceCheck = RECrystallize_PriceCheck
 local OEMarketInfo = OEMarketInfo
+local AuctionMasterApi = AuctionMaster and AuctionMaster.API
 ------------------------------------------------------------------------------
 local GetItemInfo = C_Item.GetItemInfo or GetItemInfo
 local GetItemInfoFromHyperlink = GetItemInfoFromHyperlink
@@ -188,6 +189,24 @@ local priceSources = {
         getPrice = function(itemLink)
             if not (MoneyLooter.isRetail and RECrystallize_PriceCheck) then return nil end
             return RECrystallize_PriceCheck(itemLink)
+        end,
+        getDisenchantPrice = function()
+            return nil
+        end,
+    },
+    [Constants.PriceSources.AuctionMasterUsual] = {
+        getPrice = function(itemLink)
+            if not AuctionMasterApi then return nil end
+            return AuctionMasterApi.GetUsualPrice(itemLink)
+        end,
+        getDisenchantPrice = function()
+            return nil
+        end,
+    },
+    [Constants.PriceSources.AuctionMasterLowest] = {
+        getPrice = function(itemLink)
+            if not AuctionMasterApi then return nil end
+            return AuctionMasterApi.GetLowestPrice(itemLink)
         end,
         getDisenchantPrice = function()
             return nil

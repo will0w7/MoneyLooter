@@ -20,6 +20,7 @@ globals = {
     "GetLocale",
     "TSM_API",
     "Auctionator",
+    "AuctionMaster",
     "C_Item",
     "GetItemInfo",
     "GetItemInfoFromHyperlink",

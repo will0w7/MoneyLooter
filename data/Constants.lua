@@ -117,7 +117,9 @@ Constants.PriceSources = {
     Auctionator = "Auctionator",
     Auctioneer = "Auctioneer",
     OribosExchange = "Oribos Exchange",
-    RECrystallize = "RECrystallize"
+    RECrystallize = "RECrystallize",
+    AuctionMasterUsual = "AuctionMaster Usual",
+    AuctionMasterLowest = "AuctionMaster Lowest"
 }
 
 ---@class ML_Constants_PriceSourcesOrder
@@ -126,7 +128,9 @@ Constants.PriceSourcesOrder = {
     Constants.PriceSources.Auctionator,
     Constants.PriceSources.Auctioneer,
     Constants.PriceSources.OribosExchange,
-    Constants.PriceSources.RECrystallize
+    Constants.PriceSources.RECrystallize,
+    Constants.PriceSources.AuctionMasterUsual,
+    Constants.PriceSources.AuctionMasterLowest
 }
 
 ---@class ML_Constants_ItemAction

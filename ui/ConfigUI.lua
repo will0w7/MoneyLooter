@@ -162,7 +162,7 @@ local function CreateConfigFrame()
     frame.PriceSourceDropdown = CreateFrame("Frame", "MONEYLOOTER_CONFIG_PRICE_SOURCE_DROPDOWN", frame,
         "UIDropDownMenuTemplate")
     frame.PriceSourceDropdown:SetPoint("TOPLEFT", frame, "TOPLEFT", -4, -190)
-    UIDropDownMenu_SetWidth(frame.PriceSourceDropdown, 120)
+    UIDropDownMenu_SetWidth(frame.PriceSourceDropdown, 160)
     UIDropDownMenu_Initialize(frame.PriceSourceDropdown, function()
         for _, source in ipairs(Constants.PriceSourcesOrder) do
             local info = UIDropDownMenu_CreateInfo()

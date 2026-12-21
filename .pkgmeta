@@ -16,6 +16,7 @@ optional-dependencies:
   - oribos-exchange
   - all-the-things
   - scrap
+  - auctionmaster
 tools-used:
   - devtool
   - addon-usage

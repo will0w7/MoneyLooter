@@ -2,7 +2,18 @@
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-A lightweight and fast World of Warcraft addon designed to track your gold farms. Track both raw gold and the gold value of looted items using the price source you pick in the configuration menu, TradeSkillMaster, Auctionator, Auctioneer, OribosExchange or RECrystallize, with reload protection so you don't need to worry about disconnections.
+A lightweight and fast World of Warcraft addon designed to track your gold farms. Track both raw gold and the gold value of looted items using the price source you pick in the configuration menu, TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize or AuctionMaster, with reload protection so you don't need to worry about disconnections.
+
+## 2.2 AuctionMaster support: Usual and Lowest price sources
+
+MoneyLooter now supports AuctionMaster as a price source.
+
+In the price source dropdown you'll now find two new options:
+
+- **AuctionMaster Usual** uses the median of the item's lowest prices over the last 30 days or so. A single absurd listing barely moves it, and it doesn't depend on how fresh your latest data is. This is the steady one.
+- **AuctionMaster Lowest** uses the cheapest buyout in your latest data. It reflects one moment, so it moves with every scan and can jump around a bit.
+
+As always, pick your price source in the configuration menu, there's no automatic fallback between addons (not anymore).
 
 ## 2.1 The Transmog update: AllTheThings and Scrap integration, improvements and bug fixes
 
@@ -105,15 +116,15 @@ Download the latest release from [Wago](https://addons.wago.io/addons/moneyloote
 
 | Version             | Status |
 | ------------------- | ------ |
-| Retail              | ✅      |
-| Forever             | ✅      |
-| Classic Era         | ✅      |
-| Classic Hardcore    | ✅      |
-| Season of Discovery | ✅      |
-| Burning Crusade     | ✅      |
-| WOTLK               | ✅      |
-| Cataclysm           | ✅      |
-| Mists of Pandaria   | ✅      |
+| Retail              | ✅     |
+| Forever             | ✅     |
+| Classic Era         | ✅     |
+| Classic Hardcore    | ✅     |
+| Season of Discovery | ✅     |
+| Burning Crusade     | ✅     |
+| WOTLK               | ✅     |
+| Cataclysm           | ✅     |
+| Mists of Pandaria   | ✅     |
 
 ✅ = Compatible
 
@@ -130,6 +141,7 @@ MoneyLooter uses a single, configurable price source. Open the configuration men
 - Auctioneer
 - OribosExchange (only Retail)
 - RECrystallize (only Retail, available in Wago)
+- AuctionMaster
 
 Only the selected addon is queried. There is no automatic fallback between addons: if it returns no price, the vendor sell price is used instead. **Remember to select your price source in the configuration menu, TradeSkillMaster is the default.**
 
@@ -183,7 +195,7 @@ The price format for mprice is a number followed by g(old), s(ilver) or c(opper)
 
 All settings are configured from the in-game menu. Click the **gear button** in the bottom right corner of the addon to open it, change what you need and press **Save** to apply.
 
-- **Price source:** Choose which addon provides your item prices -> TradeSkillMaster, Auctionator, Auctioneer, OribosExchange or RECrystallize. Only the selected addon is queried; there is no automatic fallback between addons.
+- **Price source:** Choose which addon provides your item prices -> TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize or AuctionMaster. Only the selected addon is queried; there is no automatic fallback between addons.
 - **Force vendor price:** Use only the vendor sell price, skipping all price addons.
 - **Use disenchant value:** Use the disenchant value when the regular price is below your minimum threshold.
 - **Force disenchant value:** One toggle per quality (Uncommon, Rare, Epic). When enabled, that quality is always valued by its disenchant value.
