@@ -25,6 +25,7 @@ local AuctioneerApi = Auctioneer
 local RECrystallize_PriceCheck = RECrystallize_PriceCheck
 local OEMarketInfo = OEMarketInfo
 local AuctionMasterApi = AuctionMaster and AuctionMaster.API
+local BootyBayBrokerApi = BootyBayBrokerAPI
 ------------------------------------------------------------------------------
 local GetItemInfo = C_Item.GetItemInfo or GetItemInfo
 local GetItemInfoFromHyperlink = GetItemInfoFromHyperlink
@@ -207,6 +208,16 @@ local priceSources = {
         getPrice = function(itemLink)
             if not AuctionMasterApi then return nil end
             return AuctionMasterApi.GetLowestPrice(itemLink)
+        end,
+        getDisenchantPrice = function()
+            return nil
+        end,
+    },
+    [Constants.PriceSources.BootyBayBroker] = {
+        getPrice = function(itemLink)
+            if not (MoneyLooter.isRetail or MoneyLooter.isForever) then return nil end
+            if not BootyBayBrokerApi then return nil end
+            return BootyBayBrokerApi.GetItemPrice(itemLink)
         end,
         getDisenchantPrice = function()
             return nil

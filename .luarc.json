@@ -8,6 +8,7 @@
     "diagnostics.globals": [
         "Auctionator",
         "AuctionMaster",
+        "BootyBayBrokerAPI",
         "SetItemRef",
         "OnHyperlinkEnter",
         "OnHyperlinkLeave",
@@ -33,7 +34,6 @@
         "RECrystallize_PriceCheck",
         "GetItemInfoFromHyperlink",
         "GetUnitName",
-        "WOW_PROJECT_MISTS_CLASSIC",
         "Auctioneer",
         "CreateTableEnumerator",
         "StaticPopupDialogs",
@@ -57,7 +57,9 @@
         "C_Item",
         "AllTheThings",
         "ATTC",
-        "Scrap"
+        "Scrap",
+        "WOW_PROJECT_CAMELOT",
+        "WOW_PROJECT_MISTS_CLASSIC"
     ],
     "runtime.version": "Lua 5.1",
     "workspace.ignoreDir": [

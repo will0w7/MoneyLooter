@@ -28,7 +28,7 @@ elseif WOW_PROJECT_ID == WOW_PROJECT_BURNING_CRUSADE_CLASSIC then
     MoneyLooter.isTBC = true
 elseif WOW_PROJECT_ID == WOW_PROJECT_MISTS_CLASSIC then
     MoneyLooter.isMists = true
-else -- FIXME
+elseif WOW_PROJECT_ID == WOW_PROJECT_CAMELOT then
     MoneyLooter.isForever = true
 end
 

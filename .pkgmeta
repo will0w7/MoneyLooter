@@ -9,6 +9,7 @@ plain-copy:
   - ui
   - media
   - utils
+  - debug
 optional-dependencies:
   - tradeskill-master
   - auctionator
@@ -17,6 +18,7 @@ optional-dependencies:
   - all-the-things
   - scrap
   - auctionmaster
+  - bootybaybroker
 tools-used:
   - devtool
   - addon-usage
