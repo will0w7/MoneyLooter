@@ -9,6 +9,8 @@ local Core = MoneyLooter.Core
 local Utils = MoneyLooter.Utils
 ---@class ML_Debug
 local Debug = MoneyLooter.Debug
+---@class ML_Data
+local Data = MoneyLooter.Data
 
 ------------------------------------------------------------------------------
 local CreateFrame = CreateFrame
@@ -197,6 +199,7 @@ local function OnPlayerMoney()
 end
 
 local function OnSellClick()
+    if Data.GetDisableSellButton() then return end
     if not isMerchantOpen then return end
     if batchActive then return end
 
@@ -251,6 +254,8 @@ eventFrame:RegisterEvent("MERCHANT_SHOW")
 eventFrame:RegisterEvent("MERCHANT_CLOSED")
 eventFrame:RegisterEvent("PLAYER_MONEY")
 eventFrame:SetScript("OnEvent", function(_, event)
+    if Data.GetDisableSellButton() then return end
+
     if event == "MERCHANT_SHOW" then
         isMerchantOpen = true
         if not button then
@@ -266,7 +271,7 @@ eventFrame:SetScript("OnEvent", function(_, event)
         sellCursor = 1
         UpdateButtonText()
         if #items > 0 then
-            print(string_format(_G.MONEYLOOTER_L_SELL_OPEN, #items, Utils.GetCoinTextString(totalValue)))
+            Debug.Info(string_format(_G.MONEYLOOTER_L_SELL_OPEN, #items, Utils.GetCoinTextString(totalValue)))
         end
     elseif event == "MERCHANT_CLOSED" then
         isMerchantOpen = false

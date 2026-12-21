@@ -4,7 +4,7 @@
 
 A lightweight and fast World of Warcraft addon designed to track your gold farms. Track both raw gold and the gold value of looted items using the price source you pick in the configuration menu, TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize or AuctionMaster, with reload protection so you don't need to worry about disconnections.
 
-## 2.2 AuctionMaster and BootyBayBroker support
+## 2.2 New price sources and a sell button toggle
 
 MoneyLooter now supports two new price sources: AuctionMaster and BootyBayBroker.
 
@@ -12,9 +12,11 @@ In the price source dropdown you'll now find:
 
 - **AuctionMaster Usual** uses the median of the item's lowest prices over the last 30 days or so. A single absurd listing barely moves it, and it doesn't depend on how fresh your latest data is. This is the steady one.
 - **AuctionMaster Lowest** uses the cheapest buyout in your latest data. It reflects one moment, so it moves with every scan and can jump around a bit.
-- **BootyBayBroker** uses the value BootyBayBroker already holds for the item, its min buyout or the market value when it has no min buyout. It's only available on Retail and Forever.
+- **BootyBayBroker** uses the value BootyBayBroker already holds for the item, its min buyout or the market value when it has no min buyout. It's only available on Retail and Forever, where BootyBayBroker runs.
 
-As always, pick your price source in the configuration menu, there's no automatic fallback between addons.
+As always, pick your price source in the configuration menu, there's no automatic fallback between addons (not anymore).
+
+This version also adds a **Disable sell button** toggle to the configuration menu. Turn it on and the ML Sell button won't show up in the vendor window, turn it off to bring it back.
 
 ## 2.1 The Transmog update: AllTheThings and Scrap integration, improvements and bug fixes
 
@@ -117,15 +119,15 @@ Download the latest release from [Wago](https://addons.wago.io/addons/moneyloote
 
 | Version             | Status |
 | ------------------- | ------ |
-| Retail              | ✅      |
-| Forever             | ✅      |
-| Classic Era         | ✅      |
-| Classic Hardcore    | ✅      |
-| Season of Discovery | ✅      |
-| Burning Crusade     | ✅      |
-| WOTLK               | ✅      |
-| Cataclysm           | ✅      |
-| Mists of Pandaria   | ✅      |
+| Retail              | ✅     |
+| Forever             | ✅     |
+| Classic Era         | ✅     |
+| Classic Hardcore    | ✅     |
+| Season of Discovery | ✅     |
+| Burning Crusade     | ✅     |
+| WOTLK               | ✅     |
+| Cataclysm           | ✅     |
+| Mists of Pandaria   | ✅     |
 
 ✅ = Compatible
 

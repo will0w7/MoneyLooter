@@ -73,7 +73,8 @@ Data.DB.prototype = {
     UseDisenchantValue = false,
     ForceUseDisenchantValue = { false, false, false, false },
     AlwaysAuctionUniqueAppearances = false,
-    ForceVendorJewellery = false
+    ForceVendorJewellery = false,
+    DisableSellButton = false
 }
 
 Data.DB.mt = {}
@@ -666,6 +667,16 @@ end
 ---@return boolean
 function Data.GetForceVendorJewellery()
     return MoneyLooterDB.ForceVendorJewellery
+end
+
+---@param value boolean
+function Data.SetDisableSellButton(value)
+    MoneyLooterDB.DisableSellButton = value
+end
+
+---@return boolean
+function Data.GetDisableSellButton()
+    return MoneyLooterDB.DisableSellButton
 end
 
 ---@param bindType integer

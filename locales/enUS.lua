@@ -96,5 +96,6 @@ Locales.enUS = function()
     L["SELL_OPEN"] = "|cFFd8de35MoneyLooter:|r Can sell %d items for %s."
     L["CONFIG_ALWAYS_AUCTION_UNIQUES"] = "Always sell at AH unique appearances"
     L["CONFIG_FORCE_VENDOR_JEWELLERY"] = "Force vendor price for jewellery"
+    L["CONFIG_DISABLE_SELL_BUTTON"] = "Disable sell button"
     return L
 end

@@ -98,5 +98,6 @@ Locales.esMX = function()
     L["SELL_OPEN"] = "|cFFd8de35MoneyLooter:|r Se pueden vender %d objetos por %s."
     L["CONFIG_ALWAYS_AUCTION_UNIQUES"] = "Vender apariencias únicas siempre en la CdS"
     L["CONFIG_FORCE_VENDOR_JEWELLERY"] = "Forzar precio de vendedor para la joyería"
+    L["CONFIG_DISABLE_SELL_BUTTON"] = "Desactivar botón de vender"
     return L
 end
