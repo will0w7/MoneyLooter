@@ -4,7 +4,7 @@
 
 A lightweight and fast World of Warcraft addon designed to track your gold farms. Track both raw gold and the gold value of looted items using the price source you pick in the configuration menu, TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize or AuctionMaster, with reload protection so you don't need to worry about disconnections.
 
-## 2.2 New price sources and a sell button toggle
+## 2.2 New price sources, a sell button toggle and a bug fix
 
 MoneyLooter now supports two new price sources: AuctionMaster and BootyBayBroker.
 
@@ -17,6 +17,8 @@ In the price source dropdown you'll now find:
 As always, pick your price source in the configuration menu, there's no automatic fallback between addons (not anymore).
 
 This version also adds a **Disable sell button** toggle to the configuration menu. Turn it on and the ML Sell button won't show up in the vendor window, turn it off to bring it back.
+
+This version also fixes a taint error that could happen in dungeons, raids and battlegrounds. Some chat messages there are marked as secret by the game, and reading them taints the addon. MoneyLooter now detects those messages and skips them, so they just don't get counted.
 
 ## 2.1 The Transmog update: AllTheThings and Scrap integration, improvements and bug fixes
 
