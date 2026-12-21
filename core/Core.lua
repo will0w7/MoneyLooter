@@ -438,9 +438,14 @@ local function GetLinkAndQuantityCraft(craftString)
     return nil
 end
 
+---@param _ any
+---@return boolean
+local isSecretValue = issecretvalue or function(_) return false end
+
 ---@param receivedString string
 ---@return boolean
 local function ReceivedMoney(receivedString)
+    if isSecretValue(receivedString) then return false end
     local received = str_match(receivedString, Constants.PatternsReceived[1])
     return received ~= nil
 end
@@ -449,6 +454,7 @@ end
 ---@param playerName2 string
 local function ChatMsgLoot(_, _, lootString, _, _, _, playerName2)
     if IsInteractionPaused() then return end
+    if isSecretValue(lootString) then return end
     if lootString == nil then return end
     if GetLinkAndQuantityCraft(lootString) then return end
 

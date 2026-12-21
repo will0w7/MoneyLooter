@@ -1,10 +1,5 @@
 {
-    "diagnostics.disable": [
-        "lowercase-global",
-        "deprecated",
-        "undefined-field",
-        "param-type-mismatch"
-    ],
+    "diagnostics.disable": ["lowercase-global", "deprecated", "undefined-field", "param-type-mismatch"],
     "diagnostics.globals": [
         "Auctionator",
         "AuctionMaster",
@@ -58,11 +53,10 @@
         "AllTheThings",
         "ATTC",
         "Scrap",
+        "issecretvalue",
         "WOW_PROJECT_CAMELOT",
         "WOW_PROJECT_MISTS_CLASSIC"
     ],
     "runtime.version": "Lua 5.1",
-    "workspace.ignoreDir": [
-        ".vscode"
-    ]
+    "workspace.ignoreDir": [".vscode"]
 }

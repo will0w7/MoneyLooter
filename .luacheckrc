@@ -92,5 +92,6 @@ globals = {
     "C_Item",
     "AllTheThings",
     "ATTC",
-    "Scrap"
+    "Scrap",
+    "issecretvalue"
 }
