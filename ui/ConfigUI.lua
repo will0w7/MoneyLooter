@@ -155,14 +155,15 @@ local function CreateConfigFrame()
     frame.AlwaysAuctionUniqueAppearances = CreateCheckboxRow(frame, -122, _G.MONEYLOOTER_L_CONFIG_ALWAYS_AUCTION_UNIQUES)
     frame.ForceVendorJewellery = CreateCheckboxRow(frame, -148, _G.MONEYLOOTER_L_CONFIG_FORCE_VENDOR_JEWELLERY)
     frame.DisableSellCheck = CreateCheckboxRow(frame, -174, _G.MONEYLOOTER_L_CONFIG_DISABLE_SELL_BUTTON)
+    frame.DisableMinimapCheck = CreateCheckboxRow(frame, -200, _G.MONEYLOOTER_L_CONFIG_DISABLE_MINIMAP)
 
     -- Price source
-    CreateSectionTitle(frame, -200, _G.MONEYLOOTER_L_CONFIG_PRICE_SOURCE)
+    CreateSectionTitle(frame, -226, _G.MONEYLOOTER_L_CONFIG_PRICE_SOURCE)
 
     local currentPriceSource = Constants.PriceSources.TradeSkillMaster
     frame.PriceSourceDropdown = CreateFrame("Frame", "MONEYLOOTER_CONFIG_PRICE_SOURCE_DROPDOWN", frame,
         "UIDropDownMenuTemplate")
-    frame.PriceSourceDropdown:SetPoint("TOPLEFT", frame, "TOPLEFT", -4, -216)
+    frame.PriceSourceDropdown:SetPoint("TOPLEFT", frame, "TOPLEFT", -4, -242)
     UIDropDownMenu_SetWidth(frame.PriceSourceDropdown, 160)
     UIDropDownMenu_Initialize(frame.PriceSourceDropdown, function()
         for _, source in ipairs(Constants.PriceSourcesOrder) do
@@ -179,13 +180,13 @@ local function CreateConfigFrame()
     end)
 
     -- TSM custom strings
-    local tsmGroup = CreateTSMStringGroup(frame, -254, _G.MONEYLOOTER_L_CONFIG_TSM_STRING,
+    local tsmGroup = CreateTSMStringGroup(frame, -280, _G.MONEYLOOTER_L_CONFIG_TSM_STRING,
         Constants.Strings.TSMString)
-    local tsmDisenchantGroup = CreateTSMStringGroup(frame, -340, _G.MONEYLOOTER_L_CONFIG_TSM_DISENCHANT_STRING,
+    local tsmDisenchantGroup = CreateTSMStringGroup(frame, -366, _G.MONEYLOOTER_L_CONFIG_TSM_DISENCHANT_STRING,
         Constants.Strings.TSMDisenchantString)
 
     -- Minimum prices
-    CreateSectionTitle(frame, -426, _G.MONEYLOOTER_L_CONFIG_MIN_PRICES)
+    CreateSectionTitle(frame, -452, _G.MONEYLOOTER_L_CONFIG_MIN_PRICES)
 
     frame.MinPriceFrames = {}
     frame.ForceDisenchantChecks = {}
@@ -196,7 +197,7 @@ local function CreateConfigFrame()
         if forceOptionQuality then
             spacing = 45
         end
-        local yOffset = -450 - (quality - minQuality) * spacing
+        local yOffset = -476 - (quality - minQuality) * spacing
         if forceOptionQuality then
             yOffset = yOffset + 30
         end
@@ -293,6 +294,7 @@ local function CreateConfigFrame()
         frame.AlwaysAuctionUniqueAppearances:SetChecked(Data.GetAlwaysAuctionUniqueAppearances())
         frame.ForceVendorJewellery:SetChecked(Data.GetForceVendorJewellery())
         frame.DisableSellCheck:SetChecked(Data.GetDisableSellButton())
+        frame.DisableMinimapCheck:SetChecked(Data.GetDisableMinimapButton())
         realUseDisenchant = Data.GetUseDisenchantValue()
         currentPriceSource = Data.GetPriceSource()
         UIDropDownMenu_SetText(frame.PriceSourceDropdown, currentPriceSource)
@@ -360,6 +362,7 @@ local function CreateConfigFrame()
         Data.SetAlwaysAuctionUniqueAppearances(frame.AlwaysAuctionUniqueAppearances:GetChecked())
         Data.SetForceVendorJewellery(frame.ForceVendorJewellery:GetChecked())
         Data.SetDisableSellButton(frame.DisableSellCheck:GetChecked())
+        Data.SetDisableMinimapButton(frame.DisableMinimapCheck:GetChecked())
         Data.SetPriceSource(currentPriceSource)
         for i = 2, 4 do
             Data.SetForceUseDisenchantValueIndex(frame.ForceDisenchantChecks[i]:GetChecked(), i)

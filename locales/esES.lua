@@ -99,5 +99,8 @@ Locales.esES = function()
     L["CONFIG_ALWAYS_AUCTION_UNIQUES"] = "Vender apariencias únicas siempre en la CdS"
     L["CONFIG_FORCE_VENDOR_JEWELLERY"] = "Forzar precio de vendedor para la joyería"
     L["CONFIG_DISABLE_SELL_BUTTON"] = "Desactivar botón de vender"
+    L["CONFIG_DISABLE_MINIMAP"] = "Desactivar botón del minimapa (requiere recargar)"
+    L["MINIMAP_TOOLTIP_LEFT"] = "|cFF36e8e6Clic izquierdo|r para mostrar/ocultar"
+    L["MINIMAP_TOOLTIP_RIGHT"] = "|cFF36e8e6Clic derecho|r para configuración"
     return L
 end

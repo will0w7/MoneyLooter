@@ -25,7 +25,6 @@ globals = {
     "C_Item",
     "GetItemInfo",
     "GetItemInfoFromHyperlink",
-    "GetMoney",
     "GetUnitName",
     "C_AddOns",
     "GetAddOnMetadata",
@@ -89,9 +88,10 @@ globals = {
     "NUM_BAG_SLOTS",
     "InCombatLockdown",
     "C_TransmogCollection",
-    "C_Item",
     "AllTheThings",
     "ATTC",
     "Scrap",
-    "issecretvalue"
+    "issecretvalue",
+    "GetCursorPosition",
+    "Minimap"
 }

@@ -300,6 +300,14 @@ function UI.UpdateLoot(item)
     UI.MLMainFrame.ItemsGoldFS:SetText(Utils.GetCoinTextString(Data.GetItemsMoney()))
 end
 
+function UI.Toggle()
+    if UI.MLMainFrame:IsShown() then
+        SetMainVisible(false)
+    else
+        SetMainVisible(true)
+    end
+end
+
 ---@param parent ML_MainFrame
 ---@return table|Frame
 local function CreateTitleBar(parent)
@@ -391,6 +399,8 @@ local function CreateResetButton(parent)
         local auctionUniqueAppearances = Data.GetAlwaysAuctionUniqueAppearances()
         local forceVendorJewellery = Data.GetForceVendorJewellery()
         local disableSellButton = Data.GetDisableSellButton()
+        local disableMinimapButton = Data.GetDisableMinimapButton()
+        local minimapButtonAngle = Data.GetMinimapButtonAngle()
         Data.ResetMoneyLooterDB()
         MoneyLooter.Core.ClearPriceCache()
         UpdateAllTexts(0, 0, 0, 0, 0)
@@ -402,6 +412,8 @@ local function CreateResetButton(parent)
         Data.SetAlwaysAuctionUniqueAppearances(auctionUniqueAppearances)
         Data.SetForceVendorJewellery(forceVendorJewellery)
         Data.SetDisableSellButton(disableSellButton)
+        Data.SetDisableMinimapButton(disableMinimapButton)
+        Data.SetMinimapButtonAngle(minimapButtonAngle)
     end)
 
     return button

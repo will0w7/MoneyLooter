@@ -74,7 +74,9 @@ Data.DB.prototype = {
     ForceUseDisenchantValue = { false, false, false, false },
     AlwaysAuctionUniqueAppearances = false,
     ForceVendorJewellery = false,
-    DisableSellButton = false
+    DisableSellButton = false,
+    MinimapButtonAngle = math.pi / 2,
+    DisableMinimapButton = false
 }
 
 Data.DB.mt = {}
@@ -677,6 +679,26 @@ end
 ---@return boolean
 function Data.GetDisableSellButton()
     return MoneyLooterDB.DisableSellButton
+end
+
+---@return number
+function Data.GetMinimapButtonAngle()
+    return MoneyLooterDB.MinimapButtonAngle
+end
+
+---@param angle number
+function Data.SetMinimapButtonAngle(angle)
+    MoneyLooterDB.MinimapButtonAngle = angle
+end
+
+---@return boolean
+function Data.GetDisableMinimapButton()
+    return MoneyLooterDB.DisableMinimapButton
+end
+
+---@param value boolean
+function Data.SetDisableMinimapButton(value)
+    MoneyLooterDB.DisableMinimapButton = value
 end
 
 ---@param bindType integer

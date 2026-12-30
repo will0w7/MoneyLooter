@@ -99,5 +99,8 @@ Locales.deDE = function()
     L["CONFIG_ALWAYS_AUCTION_UNIQUES"] = "Always sell at AH unique appearances"
     L["CONFIG_FORCE_VENDOR_JEWELLERY"] = "Force vendor price for jewellery"
     L["CONFIG_DISABLE_SELL_BUTTON"] = "Disable sell button"
+    L["CONFIG_DISABLE_MINIMAP"] = "Disable minimap button (reload required)"
+    L["MINIMAP_TOOLTIP_LEFT"] = "|cFF36e8e6Left-click|r to show/hide"
+    L["MINIMAP_TOOLTIP_RIGHT"] = "|cFF36e8e6Right-click|r for configuration"
     return L
 end

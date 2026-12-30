@@ -54,8 +54,10 @@
         "ATTC",
         "Scrap",
         "issecretvalue",
+        "GetCursorPosition",
         "WOW_PROJECT_CAMELOT",
-        "WOW_PROJECT_MISTS_CLASSIC"
+        "WOW_PROJECT_MISTS_CLASSIC",
+        "Minimap"
     ],
     "runtime.version": "Lua 5.1",
     "workspace.ignoreDir": [".vscode"]
