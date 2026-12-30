@@ -2,7 +2,20 @@
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-A lightweight and fast World of Warcraft addon designed to track your gold farms. Track both raw gold and the gold value of looted items using the price source you pick in the configuration menu, TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize or AuctionMaster, with reload protection so you don't need to worry about disconnections.
+A lightweight and fast World of Warcraft addon designed to track your gold farms. Track both raw gold and the gold value of looted items using the price source you pick in the configuration menu, with reload protection so you don't need to worry about disconnections.
+
+## 2.3 Minimap button and Midas support
+
+MoneyLooter now has a minimap button! Left-click it to show or hide the window, right-click it to open the configuration menu, and drag it around the minimap to put it where you like (the position is saved per character).
+
+If you don't want the minimap button, there's a **Disable minimap button** toggle in the configuration menu. Turn it on, save and reload (_/reload_).
+
+This version also adds two new price sources from the Midas addon:
+
+- **Midas Fair:** Uses the value that Midas considers a fair price.
+- **Midas Current:** Uses the cheapest buyout in your latest data (last scan).
+
+Midas only runs on Classic Era, Hardcore and Forever.
 
 ## 2.2 New price sources, a sell button toggle and a bug fix
 
@@ -10,9 +23,9 @@ MoneyLooter now supports two new price sources: AuctionMaster and BootyBayBroker
 
 In the price source dropdown you'll now find:
 
-- **AuctionMaster Usual** uses the median of the item's lowest prices over the last 30 days or so. A single absurd listing barely moves it, and it doesn't depend on how fresh your latest data is. This is the steady one.
-- **AuctionMaster Lowest** uses the cheapest buyout in your latest data. It reflects one moment, so it moves with every scan and can jump around a bit.
-- **BootyBayBroker** uses the value BootyBayBroker already holds for the item, its min buyout or the market value when it has no min buyout. It's only available on Retail and Forever, where BootyBayBroker runs.
+- **AuctionMaster Usual:** Uses the median of the item's lowest prices over the last 30 days or so.
+- **AuctionMaster Lowest:** Uses the cheapest buyout in your latest data (last scan).
+- **BootyBayBroker:** Uses the value BootyBayBroker already holds for the item, its min buyout or the market value when it has no min buyout. It's only available on Retail and Forever, where BootyBayBroker runs.
 
 As always, pick your price source in the configuration menu, there's no automatic fallback between addons (not anymore).
 
@@ -121,15 +134,15 @@ Download the latest release from [Wago](https://addons.wago.io/addons/moneyloote
 
 | Version             | Status |
 | ------------------- | ------ |
-| Retail              | ✅     |
-| Forever             | ✅     |
-| Classic Era         | ✅     |
-| Classic Hardcore    | ✅     |
-| Season of Discovery | ✅     |
-| Burning Crusade     | ✅     |
-| WOTLK               | ✅     |
-| Cataclysm           | ✅     |
-| Mists of Pandaria   | ✅     |
+| Retail              | ✅      |
+| Forever             | ✅      |
+| Classic Era         | ✅      |
+| Classic Hardcore    | ✅      |
+| Season of Discovery | ✅      |
+| Burning Crusade     | ✅      |
+| WOTLK               | ✅      |
+| Cataclysm           | ✅      |
+| Mists of Pandaria   | ✅      |
 
 ✅ = Compatible
 
@@ -146,7 +159,9 @@ MoneyLooter uses a single, configurable price source. Open the configuration men
 - Auctioneer
 - OribosExchange (only Retail)
 - RECrystallize (only Retail, available in Wago)
-- AuctionMaster
+- AuctionMaster (Usual or Lowest)
+- BootyBayBroker (only Retail and Forever)
+- Midas (Fair or Current, only Classic Era, Hardcore and Forever)
 
 Only the selected addon is queried. There is no automatic fallback between addons: if it returns no price, the vendor sell price is used instead. **Remember to select your price source in the configuration menu, TradeSkillMaster is the default.**
 
@@ -200,10 +215,14 @@ The price format for mprice is a number followed by g(old), s(ilver) or c(opper)
 
 All settings are configured from the in-game menu. Click the **gear button** in the bottom right corner of the addon to open it, change what you need and press **Save** to apply.
 
-- **Price source:** Choose which addon provides your item prices -> TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize or AuctionMaster. Only the selected addon is queried; there is no automatic fallback between addons.
+- **Price source:** Choose which addon provides your item prices (see [Price source](#price-source)). Only the selected addon is queried; there is no automatic fallback between addons.
 - **Force vendor price:** Use only the vendor sell price, skipping all price addons.
 - **Use disenchant value:** Use the disenchant value when the regular price is below your minimum threshold.
 - **Force disenchant value:** One toggle per quality (Uncommon, Rare, Epic). When enabled, that quality is always valued by its disenchant value.
+- **Always sell at AH unique appearances:** Sell items with a unique appearance at the auction house.
+- **Force vendor jewellery:** Use the vendor sell price for jewellery.
+- **Disable sell button:** Hide the ML Sell button in the vendor window.
+- **Disable minimap button:** Hide the minimap button (requires a reload).
 - **TSM custom string:** Your custom TSM price string, with **Validate** and **Reset** buttons.
 - **Minimum prices:** One threshold per quality (Poor through Epic) in gold/silver/copper.
 - **UI scale:** Account-wide scaling of the whole interface, from `0.5` to `2.0` (default `1.0`).
