@@ -120,7 +120,9 @@ Constants.PriceSources = {
     RECrystallize = "RECrystallize",
     AuctionMasterUsual = "AuctionMaster Usual",
     AuctionMasterLowest = "AuctionMaster Lowest",
-    BootyBayBroker = "BootyBayBroker"
+    BootyBayBroker = "BootyBayBroker",
+    MidasFair = "Midas Fair",
+    MidasCurrent = "Midas Current"
 }
 
 ---@class ML_Constants_PriceSourcesOrder
@@ -132,7 +134,9 @@ Constants.PriceSourcesOrder = {
     Constants.PriceSources.RECrystallize,
     Constants.PriceSources.AuctionMasterUsual,
     Constants.PriceSources.AuctionMasterLowest,
-    Constants.PriceSources.BootyBayBroker
+    Constants.PriceSources.BootyBayBroker,
+    Constants.PriceSources.MidasFair,
+    Constants.PriceSources.MidasCurrent
 }
 
 ---@class ML_Constants_ItemAction

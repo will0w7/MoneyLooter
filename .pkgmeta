@@ -19,6 +19,7 @@ optional-dependencies:
   - scrap
   - auctionmaster
   - bootybaybroker
+  - midas
 tools-used:
   - devtool
   - addon-usage

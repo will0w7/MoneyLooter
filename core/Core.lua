@@ -26,6 +26,7 @@ local RECrystallize_PriceCheck = RECrystallize_PriceCheck
 local OEMarketInfo = OEMarketInfo
 local AuctionMasterApi = AuctionMaster and AuctionMaster.API
 local BootyBayBrokerApi = BootyBayBrokerAPI
+local MidasApi = MidasAPI
 ------------------------------------------------------------------------------
 local GetItemInfo = C_Item.GetItemInfo or GetItemInfo
 local GetItemInfoFromHyperlink = GetItemInfoFromHyperlink
@@ -218,6 +219,26 @@ local priceSources = {
             if not (MoneyLooter.isRetail or MoneyLooter.isForever) then return nil end
             if not BootyBayBrokerApi then return nil end
             return BootyBayBrokerApi.GetItemPrice(itemLink)
+        end,
+        getDisenchantPrice = function()
+            return nil
+        end,
+    },
+    [Constants.PriceSources.MidasFair] = {
+        getPrice = function(itemLink)
+            if not (MoneyLooter.isClassic or MoneyLooter.isForever) then return nil end
+            if not MidasApi then return nil end
+            return MidasApi.GetFairPrice(itemLink)
+        end,
+        getDisenchantPrice = function()
+            return nil
+        end,
+    },
+    [Constants.PriceSources.MidasCurrent] = {
+        getPrice = function(itemLink)
+            if not (MoneyLooter.isClassic or MoneyLooter.isForever) then return nil end
+            if not MidasApi then return nil end
+            return MidasApi.GetCurrentPrice(itemLink)
         end,
         getDisenchantPrice = function()
             return nil

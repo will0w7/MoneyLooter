@@ -93,5 +93,6 @@ globals = {
     "Scrap",
     "issecretvalue",
     "GetCursorPosition",
-    "Minimap"
+    "Minimap",
+    "MidasAPI"
 }

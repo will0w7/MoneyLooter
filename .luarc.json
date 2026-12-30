@@ -57,7 +57,8 @@
         "GetCursorPosition",
         "WOW_PROJECT_CAMELOT",
         "WOW_PROJECT_MISTS_CLASSIC",
-        "Minimap"
+        "Minimap",
+        "MidasAPI"
     ],
     "runtime.version": "Lua 5.1",
     "workspace.ignoreDir": [".vscode"]

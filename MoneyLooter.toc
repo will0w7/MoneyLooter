@@ -14,7 +14,7 @@
 
 ## SavedVariables: MoneyLooterXDB
 ## SavedVariablesPerCharacter: MoneyLooterDB
-## OptionalDeps: TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize, AllTheThings, Scrap, AuctionMaster, BootyBayBroker
+## OptionalDeps: TradeSkillMaster, Auctionator, Auctioneer, OribosExchange, RECrystallize, AllTheThings, Scrap, AuctionMaster, BootyBayBroker, Midas
 
 debug\Manifest.xml
 
