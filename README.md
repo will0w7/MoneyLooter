@@ -223,6 +223,7 @@ All settings are configured from the in-game menu. Click the **gear button** in 
 - **Force vendor jewellery:** Use the vendor sell price for jewellery.
 - **Disable sell button:** Hide the ML Sell button in the vendor window.
 - **Disable minimap button:** Hide the minimap button (requires a reload).
+- **Include mailbox loot:** Count the items you take from the mailbox while MoneyLooter is running, for example boss loot you left behind that was mailed to you. This counts **every** item you take, including auction house purchases and mail from other characters. Mailed gold is not counted. If you change it with the mailbox open, reopen the mailbox to apply it.
 - **TSM custom string:** Your custom TSM price string, with **Validate** and **Reset** buttons.
 - **Minimum prices:** One threshold per quality (Poor through Epic) in gold/silver/copper.
 - **UI scale:** Account-wide scaling of the whole interface, from `0.5` to `2.0` (default `1.0`).

@@ -76,7 +76,8 @@ Data.DB.prototype = {
     ForceVendorJewellery = false,
     DisableSellButton = false,
     MinimapButtonAngle = math.pi / 2,
-    DisableMinimapButton = false
+    DisableMinimapButton = false,
+    IncludeMailboxLoot = false
 }
 
 Data.DB.mt = {}
@@ -699,6 +700,16 @@ end
 ---@param value boolean
 function Data.SetDisableMinimapButton(value)
     MoneyLooterDB.DisableMinimapButton = value
+end
+
+---@return boolean
+function Data.GetIncludeMailboxLoot()
+    return MoneyLooterDB.IncludeMailboxLoot
+end
+
+---@param value boolean
+function Data.SetIncludeMailboxLoot(value)
+    MoneyLooterDB.IncludeMailboxLoot = value
 end
 
 ---@param bindType integer
