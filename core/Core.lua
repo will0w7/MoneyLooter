@@ -73,6 +73,7 @@ local UpdateLoot = MoneyLooter.UI.UpdateLoot
 local UpdateRawMoney = MoneyLooter.UI.UpdateRawMoney
 local GetAlwaysAuctionUniqueAppearances = Data.GetAlwaysAuctionUniqueAppearances
 local GetForceVendorJewellery = Data.GetForceVendorJewellery
+local GetIncludeMailboxLoot = Data.GetIncludeMailboxLoot
 ------------------------------------------------------------------------------
 local playerName = GetUnitName("player")
 local itemInfoCache = {}
@@ -524,6 +525,10 @@ end
 
 ---@param interaction Enum.PlayerInteractionType
 local function PInteractionManagerShow(_, _, interaction)
+    -- keep counting items taken from the mailbox if the user wants them, the
+    -- mailed money is still ignored because closing the mailbox resets OldMoney
+    if interaction == Enum.PlayerInteractionType.MailInfo and GetIncludeMailboxLoot() then return end
+
     if Constants.RelevantInteractions[interaction] then
         SetInteractionPaused(true)
     end
